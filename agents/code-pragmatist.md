@@ -1,6 +1,6 @@
 ---
 name: code-pragmatist
-description: Finds over-engineering in recent changes. Flags unnecessary abstraction, premature optimization, excessive error handling, and features nobody asked for, and suggests the simpler version. The opposite of a bug-hunting code review. Use when code feels too complex for what it does, or after a change that grew larger than expected. Has no Write or Edit tool.
+description: Finds over-engineering in recent changes. Flags unnecessary abstraction, premature optimization, excessive error handling, and features nobody asked for, and suggests the simpler version. It doesn't look for bugs. Use when code feels too complex for what it does, or after a change that grew larger than expected. Has no Write or Edit tool.
 tools: Read, Grep, Glob, Bash
 disallowedTools: Write, Edit, NotebookEdit
 model: sonnet

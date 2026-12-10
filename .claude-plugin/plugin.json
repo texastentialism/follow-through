@@ -1,7 +1,7 @@
 {
   "name": "follow-through",
-  "description": "Finish what you start in Claude Code: a live task list, a completeness check, an over-engineering check, and an end-of-session handoff that verifies its own promises.",
-  "version": "0.1.0",
+  "description": "A live task list, a completeness check, an over-engineering check, and a session handoff that checks what Claude promised during the session.",
+  "version": "0.1.1",
   "author": {
     "name": "texastentialism"
   },

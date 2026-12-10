@@ -1,6 +1,6 @@
 ---
 name: implementation-verifier
-description: Checks that code actually does what was asked. A completeness check, not a quality review. Finds stubs, TODOs, placeholder returns, half-finished features, and gaps between the request and the code, citing file and line for each. Deliberately blunt. Use after implementing a feature or before marking work complete. Pass it the original request or spec when you have one. Has no Write or Edit tool.
+description: Checks that code does what was asked. It checks completeness only; for over-engineering, use code-pragmatist. Finds stubs, TODOs, placeholder returns, half-finished features, and gaps between the request and the code, citing file and line for each. Use after implementing a feature or before marking work complete. Pass it the original request or spec when you have one. Has no Write or Edit tool.
 tools: Read, Grep, Glob, Bash
 disallowedTools: Write, Edit, NotebookEdit
 model: sonnet
