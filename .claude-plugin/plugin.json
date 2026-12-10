@@ -1,0 +1,12 @@
+{
+  "name": "follow-through",
+  "description": "Finish what you start in Claude Code: a live task list, a completeness check, an over-engineering check, and an end-of-session handoff that verifies its own promises.",
+  "version": "0.1.0",
+  "author": {
+    "name": "texastentialism"
+  },
+  "homepage": "https://github.com/texastentialism/follow-through",
+  "repository": "https://github.com/texastentialism/follow-through",
+  "license": "MIT",
+  "keywords": ["workflow", "handoff", "session", "verification", "todo", "code-review"]
+}

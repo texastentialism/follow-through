@@ -1,0 +1,18 @@
+{
+  "name": "follow-through",
+  "description": "Claude Code workflow tools for finishing work and handing it off between sessions.",
+  "owner": {
+    "name": "texastentialism"
+  },
+  "plugins": [
+    {
+      "name": "follow-through",
+      "source": "./",
+      "description": "A live task list, a completeness check, an over-engineering check, and an end-of-session handoff that verifies its own promises.",
+      "version": "0.1.0",
+      "author": {
+        "name": "texastentialism"
+      }
+    }
+  ]
+}
